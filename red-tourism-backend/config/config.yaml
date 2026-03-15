@@ -1,0 +1,38 @@
+server:
+  port: 8080
+  mode: debug  # debug | release
+
+database:
+  host: localhost
+  port: 3306
+  user: root
+  password: "123456"
+  dbname: red_tourism
+  charset: utf8mb4
+  max_open_conns: 100
+  max_idle_conns: 10
+
+jwt:
+  secret: "red-tourism-secret-key-2024"
+  expire_hours: 24
+  refresh_hours: 168  # 7 days
+
+upload:
+  path: ./uploads
+  max_size: 800  # MB
+  allowed_types:
+    - jpg
+    - jpeg
+    - png
+    - gif
+    - mp4
+    - webm
+
+redis:
+  host: localhost
+  port: 6379
+  password: ""
+  db: 0
+
+amap:
+  key: "your-amap-web-service-key"
